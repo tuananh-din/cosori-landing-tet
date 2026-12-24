@@ -2,7 +2,7 @@
 
 Cập nhật: 2026-12-24.
 
-Mã nguồn: https://github.com/tuananh-din/cosori-landing-tet (kho riêng tư, nhánh `main`). Không ghi số dòng code ở đây: con số đó lỗi thời ngay sau mỗi lần sửa.
+Mã nguồn: https://github.com/tuananh-din/cosori-landing-tet (kho công khai, nhánh `main`). Không ghi số dòng code ở đây: con số đó lỗi thời ngay sau mỗi lần sửa.
 
 ## Cấu trúc thư mục
 
