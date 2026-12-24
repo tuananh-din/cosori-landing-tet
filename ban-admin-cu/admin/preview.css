@@ -1,0 +1,10 @@
+.editing [data-f]{cursor:pointer}.editing [data-f]:hover{outline:2px dashed #2f7cf6;outline-offset:3px}
+.editing [data-s]{position:relative}.editing header[data-s]{position:sticky}.editing .contact[data-s]{position:fixed}
+.editing .pv-sec{box-shadow:inset 0 0 0 3px #2f7cf6}.editing .pv-sel{outline:3px solid #2f7cf6!important;outline-offset:3px}
+.editing [contenteditable]{cursor:text;white-space:pre-wrap;min-width:20px}.editing [contenteditable]:empty:before{content:"Nhập chữ";opacity:.5}
+.editing [data-f]:empty:not(video):not(img){display:inline-block;min-width:80px;min-height:1em;background:#2f7cf622}
+[data-hidden]{opacity:.32;filter:grayscale(1)}body:not(.editing) [data-hidden]{display:none}
+.noimg{display:grid;place-items:center;min-height:140px;background:#8882;border:2px dashed #8888;border-radius:14px;font-size:14px}
+.heroimg.noimg{z-index:0}
+#tools{position:absolute;z-index:50;display:flex;gap:2px;background:#2f7cf6;border-radius:8px;padding:4px;font:600 13px Arial,sans-serif;color:#fff;box-shadow:0 4px 18px #0004}
+#tools[hidden]{display:none}#tools button{height:32px;min-width:32px;border-radius:6px;padding:0 8px;color:#fff;display:grid;place-items:center}#tools button:hover{background:#fff3}#tools svg{width:17px;height:17px;display:block}

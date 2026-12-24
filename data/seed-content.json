@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "site": {
+    "lang": "vi",
+    "title": "Tết nhẹ việc bếp | COSORI Việt Nam",
+    "description": "Vào bếp thảnh thơi cùng trợ thủ COSORI: cẩm nang 9 món ngon ngày Tết, gợi ý chọn nồi chiên không dầu, nồi cơm điện và ưu đãi Tết chính hãng.",
+    "ogImage": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/hero.webp",
+    "canonicalUrl": "",
+    "indexable": false,
+    "favicon": "",
+    "logo": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/logo.png",
+    "logoAlt": "COSORI",
+    "gtmId": "",
+    "theme": {
+      "primary": "#cb2602",
+      "heroBg": "#ab1607",
+      "heading": "#9e210e",
+      "text": "#36202b",
+      "background": "#fffbf5",
+      "cream": "#f9e8cf",
+      "accent": "#ffd59e",
+      "videoBg": "#2c362b",
+      "footerBg": "#2c1c28",
+      "headingFont": "georgia",
+      "bodyFont": "arial"
+    },
+    "contact": {
+      "enabled": true,
+      "buttonLabel": "Liên hệ",
+      "title": "Liên hệ COSORI Việt Nam",
+      "phone": "1900 633 353",
+      "email": "cosorivietnamofficial@gmail.com",
+      "chatLabel": "Nhắn qua Facebook",
+      "chatUrl": "https://www.facebook.com/cosori.vietnam/"
+    }
+  },
+  "products": [
+    {
+      "id": "dual-blaze",
+      "name": "Dual Blaze 6.4L",
+      "shortName": "Dual Blaze",
+      "description": "Gia nhiệt kép 360 ThermoIQ™ và kết nối VeSync giúp bạn bớt lật trở khi nướng gà, sườn cho cả nhà.",
+      "url": "https://cosori.com.vn/san-pham/noi-chien-khong-dau-6-4-lit-cosori-dual-blaze-6-4l-p585s/",
+      "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/p0.jpg"
+    },
+    {
+      "id": "turboblaze",
+      "name": "TurboBlaze 6L",
+      "shortName": "TurboBlaze",
+      "description": "9 chức năng, quạt DC 5 tốc độ, dải nhiệt 30–230°C cho món chiên, bánh và trái cây sấy.",
+      "url": "https://cosori.com.vn/san-pham/noi-chien-khong-dau-6-lit-cosori-turboblaze-6l-dc601/",
+      "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/p1.webp"
+    },
+    {
+      "id": "rice-r501",
+      "name": "Rice Cooker R501",
+      "shortName": "R501",
+      "description": "Nồi cơm 5 lít với 17 chức năng và Fuzzy Logic cho mâm xôi, cơm và các món hầm.",
+      "url": "https://cosori.com.vn/san-pham/noi-com-dien-da-nang-5-lit-cosori-r501/",
+      "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/p2.webp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "header",
+      "type": "header",
+      "enabled": true,
+      "data": {
+        "announcement": {
+          "enabled": false,
+          "text": "Ưu đãi Tết chính hãng COSORI đang diễn ra trên Shopee Mall",
+          "linkLabel": "Xem ưu đãi",
+          "href": "#uu-dai"
+        },
+        "nav": [
+          { "label": "Thông điệp", "href": "#thong-diep" },
+          { "label": "Video", "href": "#video" },
+          { "label": "9 món ngon", "href": "#cong-thuc" },
+          { "label": "Chọn trợ thủ", "href": "#chon-tro-thu" }
+        ],
+        "cta": { "label": "Xem ưu đãi", "href": "#uu-dai" }
+      }
+    },
+    {
+      "id": "hero",
+      "type": "hero",
+      "enabled": true,
+      "data": {
+        "eyebrow": "✦　 COSORI VIỆT NAM　 /　 TẾT 2027",
+        "titleLine1": "Tết nhẹ",
+        "titleLine2": "việc bếp",
+        "subtitle": "Vào bếp thảnh thơi cùng trợ thủ COSORI",
+        "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/hero.webp",
+        "imageAlt": "Mâm cỗ Tết bên hai nồi chiên COSORI",
+        "buttons": [
+          { "label": "Khám phá công thức", "href": "#cong-thuc", "style": "solid" },
+          { "label": "Chọn trợ thủ nhà bếp", "href": "#chon-tro-thu", "style": "line" }
+        ]
+      }
+    },
+    {
+      "id": "thong-diep",
+      "type": "message",
+      "enabled": true,
+      "data": {
+        "trustItems": [
+          { "text": "Bảo hành chính hãng 2 năm" },
+          { "text": "Hỗ trợ vận chuyển bảo hành 2 chiều" },
+          { "text": "Tư vấn giao hàng dịp Tết" }
+        ],
+        "eyebrow": "✽　 TẾT NHẸ VIỆC BẾP　 ✽",
+        "titleLead": "Trọn vẹn",
+        "titleHighlight": "phút sum vầy",
+        "text": "Một mùa Tết thảnh thơi bắt đầu từ những trợ thủ phù hợp trong gian bếp. Từ lúc chuẩn bị đón Tết, nấu mâm cỗ sum vầy đến biến tấu món ngon sau Tết, COSORI giúp cả nhà dễ dàng san sẻ việc bếp và có thêm thời gian bên nhau.",
+        "values": [
+          {
+            "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/cook.jpg",
+            "imageAlt": "Chuẩn bị bữa cơm",
+            "title": "Nấu nhanh rảnh tay",
+            "text": "Bớt thời gian canh bếp khi chuẩn bị nhiều món."
+          },
+          {
+            "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/d3.webp",
+            "imageAlt": "Gà nướng",
+            "title": "Đậm vị ít dầu",
+            "text": "Giòn vàng bên ngoài, giữ vị ngọt bên trong."
+          },
+          {
+            "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/family.webp",
+            "imageAlt": "Cùng chia sẻ món ngon",
+            "title": "Cả nhà cùng vui",
+            "text": "Người làm bánh, người bày mâm, cùng nhau đón Tết."
+          }
+        ],
+        "cta": { "label": "Cùng COSORI vào bếp", "href": "#video" }
+      }
+    },
+    {
+      "id": "video",
+      "type": "video",
+      "enabled": true,
+      "data": {
+        "eyebrow": "GÓC NHÌN TỪ NHỮNG CĂN BẾP THẬT",
+        "title": "Cùng COSORI vào bếp",
+        "text": "Tết năm nay, nhiều gia đình chọn cách vào bếp nhẹ nhàng hơn. Cùng khám phá cách họ chuẩn bị mâm cơm sum vầy, làm món đãi khách và chăm lo cho bố mẹ.",
+        "mainVideo": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/story.mp4",
+        "mainPoster": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/hero.webp",
+        "caption": "Video và câu chuyện minh họa",
+        "recipeLinkLabel": "Xem công thức",
+        "productLinkLabel": "Xem sản phẩm",
+        "dialogEyebrow": "VIDEO MINH HỌA",
+        "productsDialogTitle": "Trợ thủ trong video",
+        "stories": [
+          {
+            "title": "Quà cho bố mẹ",
+            "quote": "Một món quà để bố mẹ bớt tất bật bên bếp và có thêm thời gian ngồi cùng con cháu.",
+            "thumbnail": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/gift.webp",
+            "video": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/v0.mp4",
+            "recipeGroup": "",
+            "productIds": ["turboblaze", "dual-blaze"]
+          },
+          {
+            "title": "Bánh mứt tại nhà",
+            "quote": "Từ căn bếp nhỏ, cả nhà cùng làm bánh quy và sấy trái cây để đãi khách đầu năm.",
+            "thumbnail": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/d2.webp",
+            "video": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/v1.mp4",
+            "recipeGroup": "an-vat",
+            "productIds": ["turboblaze"]
+          },
+          {
+            "title": "Mâm cơm đãi khách",
+            "quote": "Khi nồi lo phần nướng sườn, cả nhà có thể cùng chuẩn bị rau và bày bàn.",
+            "thumbnail": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/d5.webp",
+            "video": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/v2.mp4",
+            "recipeGroup": "mon-man",
+            "productIds": ["dual-blaze"]
+          },
+          {
+            "title": "Lần đầu phụ bếp",
+            "quote": "Người mới vào bếp cũng có thể góp một đĩa xôi gấc đỏ tươi cho mâm cỗ.",
+            "thumbnail": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/cook.jpg",
+            "video": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/v3.mp4",
+            "recipeGroup": "mon-man",
+            "productIds": ["rice-r501", "dual-blaze"]
+          },
+          {
+            "title": "Làm mới món Tết",
+            "quote": "Bánh chưng và giò chả còn lại sau bữa cỗ trở thành món giòn nóng cho bữa sáng.",
+            "thumbnail": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/d7.webp",
+            "video": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/v4.mp4",
+            "recipeGroup": "nau-nhanh",
+            "productIds": ["turboblaze", "dual-blaze"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cong-thuc",
+      "type": "recipes",
+      "enabled": true,
+      "data": {
+        "eyebrow": "SỔ TAY COSORI",
+        "title": "Cẩm nang 9 món ngon",
+        "allGroupsLabel": "Tất cả",
+        "allDevicesLabel": "Tất cả thiết bị",
+        "countSuffix": "món",
+        "cardCta": "Xem công thức",
+        "emptyText": "Chưa có món phù hợp với hai lựa chọn này.",
+        "resetLabel": "Xem tất cả món",
+        "dialogEyebrow": "BÀI VIẾT MINH HỌA",
+        "dialogProductPrefix": "Trợ thủ gợi ý",
+        "dialogProductCta": "Xem sản phẩm",
+        "dialogBackLabel": "Về cẩm nang",
+        "groups": [
+          { "id": "mon-man", "label": "Món mặn đãi tiệc" },
+          { "id": "an-vat", "label": "Ăn vặt & làm bánh" },
+          { "id": "nau-nhanh", "label": "Nấu nhanh & biến tấu" }
+        ],
+        "recipes": [
+          {
+            "name": "Gà nướng mật ong",
+            "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/d3.webp",
+            "minutes": 60,
+            "level": "Vừa",
+            "group": "mon-man",
+            "productId": "dual-blaze",
+            "tip": "Thấm khô da gà trước khi ướp. Phết mật ong ở cuối quá trình nướng để lớp da lên màu đẹp."
+          },
+          {
+            "name": "Bánh quy bơ",
+            "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/d1.webp",
+            "minutes": 35,
+            "level": "Dễ",
+            "group": "an-vat",
+            "productId": "turboblaze",
+            "tip": "Đánh bơ với đường, trộn bột và tạo hình. Chừa khoảng cách để bánh có chỗ nở."
+          },
+          {
+            "name": "Bánh chưng chiên giòn",
+            "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/d7.webp",
+            "minutes": 18,
+            "level": "Dễ",
+            "group": "nau-nhanh",
+            "productId": "turboblaze",
+            "tip": "Dùng lạt cắt bánh thành lát đều. Xếp thoáng và chiên hai lần nhiệt để vỏ giòn mà nhân còn mềm."
+          },
+          {
+            "name": "Heo quay da giòn",
+            "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/d4.webp",
+            "minutes": 75,
+            "level": "Vừa",
+            "group": "mon-man",
+            "productId": "dual-blaze",
+            "tip": "Lau thật khô mặt da. Khi ướp, giữ gia vị ở phần thịt để da dễ giòn."
+          },
+          {
+            "name": "Khô gà lá chanh",
+            "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/d0.webp",
+            "minutes": 50,
+            "level": "Dễ",
+            "group": "an-vat",
+            "productId": "turboblaze",
+            "tip": "Xé thịt gà đã luộc theo thớ, trộn với lá chanh và gia vị. Dàn mỏng từng mẻ để sợi gà khô đều."
+          },
+          {
+            "name": "Xôi gấc ngày Tết",
+            "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/d6.webp",
+            "minutes": 50,
+            "level": "Dễ",
+            "group": "mon-man",
+            "productId": "rice-r501",
+            "tip": "Trộn nếp đã ngâm với thịt gấc. Đảo nhẹ cho màu đỏ phủ đều từng hạt trước khi nấu."
+          },
+          {
+            "name": "Sườn nướng mật ong",
+            "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/d5.webp",
+            "minutes": 45,
+            "level": "Vừa",
+            "group": "mon-man",
+            "productId": "dual-blaze",
+            "tip": "Chia sườn thành miếng đều nhau. Để riêng một phần sốt sạch dùng quét mặt sườn cuối mẻ."
+          },
+          {
+            "name": "Trái cây sấy",
+            "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/d2.webp",
+            "minutes": 180,
+            "level": "Dễ",
+            "group": "an-vat",
+            "productId": "turboblaze",
+            "tip": "Thái trái cây thành lát đều nhau. Xếp một lớp để các lát khô đều và giữ màu đẹp."
+          },
+          {
+            "name": "Giò chả chiên vàng",
+            "image": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/d8.webp",
+            "minutes": 12,
+            "level": "Dễ",
+            "group": "nau-nhanh",
+            "productId": "dual-blaze",
+            "tip": "Cắt giò thành lát vừa ăn, xếp một lớp trong giỏ. Dùng kèm dưa góp để cân bằng vị."
+          }
+        ]
+      }
+    },
+    {
+      "id": "chon-tro-thu",
+      "type": "products",
+      "enabled": true,
+      "data": {
+        "eyebrow": "GỢI Ý THEO NHU CẦU",
+        "title": "Chọn trợ thủ nhà bếp",
+        "text": "Chọn theo món bạn hay nấu và khẩu phần của gia đình.",
+        "featuredIds": ["dual-blaze", "turboblaze"],
+        "secondaryIds": ["rice-r501"],
+        "cardCta": "Xem sản phẩm",
+        "compare": {
+          "enabled": true,
+          "buttonLabel": "So sánh hai nồi chiên",
+          "title": "Chọn nồi theo món bạn hay nấu",
+          "criterionLabel": "Tiêu chí",
+          "productA": "dual-blaze",
+          "productB": "turboblaze",
+          "linkPrefix": "Xem",
+          "rows": [
+            { "criterion": "Dung tích", "a": "6,4 lít", "b": "6 lít" },
+            { "criterion": "Phù hợp", "a": "Gà, thịt quay, sườn", "b": "Bánh, món sấy, chiên giòn" },
+            { "criterion": "Điểm nổi bật", "a": "Hai thanh nhiệt, VeSync", "b": "Quạt DC 5 tốc độ" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "uu-dai",
+      "type": "promo",
+      "enabled": true,
+      "data": {
+        "eyebrow": "SHOPEE MALL　 /　 BẢN MINH HỌA",
+        "title": "Ưu đãi Tết chính hãng COSORI",
+        "buttons": [
+          {
+            "label": "Mua ngay trên Shopee",
+            "href": "https://shopee.vn/cosori.vietnam?utm_source=cosori.com.vn&utm_medium=referral&utm_campaign=tet_nhe_viec_bep_2027&utm_content=promo",
+            "style": "solid",
+            "trackingId": "buy"
+          },
+          {
+            "label": "Xem chính sách bảo hành",
+            "href": "https://cosori.com.vn/chinh-sach-bao-hanh/",
+            "style": "line",
+            "trackingId": ""
+          }
+        ],
+        "text": "Bảo hành chính hãng 2 năm\nHỗ trợ vận chuyển bảo hành 2 chiều qua J&T và Nhất Tín",
+        "gifts": [
+          { "title": "Cân thông minh Etekcity", "condition": "Khi mua Dual Blaze hoặc TurboBlaze*", "icon": "scale", "image": "" },
+          { "title": "Tạp dề COSORI", "condition": "Khi đánh giá sản phẩm*", "icon": "apron", "image": "" }
+        ],
+        "note": "* Minh họa chương trình mua hàng và đánh giá từ 01/12/2026. Quà Tết 2027 chưa được xác nhận. Xem điều kiện hiện hành trên Shopee."
+      }
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "enabled": true,
+      "data": {
+        "aboutLabel": "Về chúng tôi",
+        "aboutUrl": "https://cosori.com.vn/gioi-thieu/",
+        "address": "Tầng 7, Tòa nhà UOA, 6 Tân Trào, Phường Tân Mỹ, TP. Hồ Chí Minh",
+        "productsTitle": "Sản phẩm",
+        "productIds": ["dual-blaze", "turboblaze", "rice-r501"],
+        "socials": [
+          { "label": "Facebook", "href": "https://www.facebook.com/cosori.vietnam/" },
+          { "label": "Instagram", "href": "https://www.instagram.com/cosori.vietnam/" },
+          { "label": "TikTok", "href": "https://www.tiktok.com/@cosori.vietnam" },
+          { "label": "Shopee", "href": "https://shopee.vn/cosori.vietnam?utm_source=cosori.com.vn&utm_medium=referral&utm_campaign=tet_nhe_viec_bep_2027&utm_content=footer" }
+        ],
+        "supportTitle": "Hỗ trợ",
+        "qrImage": "https://cosori-tet-nhe-viec-bep-27-demo.social944784.chatgpt.site/qr.jpg",
+        "qrAlt": "Zalo COSORI",
+        "copyright": "© 2026 COSORI · Công ty TNHH Thiết bị Thông minh O-Tech Việt Nam là nhà phân phối chính hãng"
+      }
+    }
+  ]
+}

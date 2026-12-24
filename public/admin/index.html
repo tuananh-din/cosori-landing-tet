@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Quản trị landing page · COSORI</title>
+  <link rel="stylesheet" href="admin-base-layout.css">
+  <link rel="stylesheet" href="admin-forms-and-lists.css">
+  <link rel="stylesheet" href="admin-modals-and-panels.css">
+  <script type="module" src="admin-app.mjs"></script>
+</head>
+<body>
+  <div id="app" class="app" hidden>
+    <header id="topbar" class="topbar"></header>
+    <nav id="rail" class="rail" aria-label="Khu vực quản trị"></nav>
+    <aside id="panel" class="panel" aria-label="Bảng chỉnh sửa"></aside>
+    <section class="preview" aria-label="Xem trước trang">
+      <div id="preview-toolbar" class="preview-toolbar"></div>
+      <div id="preview-stage" class="preview-stage"></div>
+    </section>
+  </div>
+  <div id="login" class="login-screen" hidden></div>
+  <div id="boot" class="boot-screen" role="status">Đang tải trang quản trị…</div>
+  <div id="toasts" class="toasts" popover="manual" aria-live="polite"></div>
+  <datalist id="cms-anchor-list"></datalist>
+  <noscript><p class="boot-screen">Trang quản trị cần bật JavaScript.</p></noscript>
+</body>
+</html>

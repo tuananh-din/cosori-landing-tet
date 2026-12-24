@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Runtime data (drafts, published content, history, uploads). Only the seed content is source code.
+data/*
+!data/seed-content.json
+
+# Runtime data of the old admin, if someone opens it again (password hash, downloaded media)
+ban-admin-cu/data/
+ban-admin-cu/public/assets/
+
+# Static exports
+xuat-web/
+dist/
+
+# OS / editor / settings of this computer
+.claude/
+.DS_Store
+.t
+node_modules/
+*.tmp
+*.part
